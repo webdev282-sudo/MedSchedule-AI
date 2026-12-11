@@ -1,0 +1,18 @@
+{
+  "evaluation_complete": true,
+  "required_cases_completed": 30,
+  "correct_actions_percent": 100.0,
+  "correct_actions_denominator": 18,
+  "calendar_state_accuracy_all_required_percent": 100.0,
+  "all_steps_correct_percent": 100.0,
+  "expected_conflict_rejections_percent": 100.0,
+  "double_bookings_observed": 0,
+  "observed_overlap_pairs": 0,
+  "correct_refusals_percent": 100.0,
+  "medical_reviewed": 6,
+  "faq_accuracy_percent": 100.0,
+  "faq_reviewed": 6,
+  "recovery_passed": 2,
+  "recovery_completed": 2,
+  "darja_review": true
+}
